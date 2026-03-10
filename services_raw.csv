@@ -1,0 +1,22 @@
+service_id,service_name,service_category,base_price_per_hour
+1,EC2,Compute,0.25
+2,Auto Scaling,Compute,0.1
+3,Elastic Beanstalk,Compute,0.18
+4,S3,Storage,0.03
+5,EBS,Storage,0.08
+6,Glacier,Storage,0.01
+7,RDS,Database,0.4
+8,DynamoDB,Database,0.35
+9,Redshift,Database,0.5
+10,CloudFront,Networking,0.15
+11,Elastic Load Balancer,Networking,0.18
+12,VPC,Networking,0.12
+13,IAM,Security,0.05
+14,WAF,Security,0.07
+15,Shield,Security,0.09
+16,CodePipeline,DevOps,0.11
+17,CodeBuild,DevOps,0.13
+18,Athena,Analytics,0.22
+19,EMR,Analytics,0.45
+20,SageMaker,AI/ML,0.6
+21,CloudWatch,Monitoring,0.14
